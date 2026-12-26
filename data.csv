@@ -1,0 +1,16 @@
+Order_ID,Product,Category,Sales,Profit,Quantity,Region
+101,Laptop,Electronics,50000,8000,2,Chennai
+102,Mobile,Electronics,25000,5000,3,Bangalore
+103,Chair,Furniture,8000,1500,4,Chennai
+104,Table,Furniture,12000,2000,2,Hyderabad
+105,Headphones,Electronics,3000,800,5,Bangalore
+106,Notebook,Stationery,500,100,10,Chennai
+107,Pen,Stationery,200,50,20,Hyderabad
+108,Laptop,Electronics,55000,9000,2,Bangalore
+109,Chair,Furniture,7500,1200,3,Hyderabad
+110,Mobile,Electronics,30000,6000,4,Chennai
+111,Table,Furniture,15000,2500,3,Bangalore
+112,Notebook,Stationery,600,150,12,Hyderabad
+113,Headphones,Electronics,4000,1000,6,Chennai
+114,Pen,Stationery,300,75,25,Bangalore
+115,Laptop,Electronics,60000,10000,2,Hyderabad
